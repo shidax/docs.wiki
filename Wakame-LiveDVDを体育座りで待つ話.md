@@ -16,6 +16,8 @@
 
 こんな感じで設定します。
 
+![VirtualBox設定](https://raw.githubusercontent.com/shidax/docs/master/wakame-livedvd/vbox_configuration.jpg)
+
 LiveCD/DVDなんていうチェックもあったので、チェックしておきます。
 自分は、ホストオンリーネットワークに変えておきました。
 
@@ -23,7 +25,11 @@ LiveCD/DVDなんていうチェックもあったので、チェックしてお�
 
 普通に起動できます。
 
+![ログイン画面](https://raw.githubusercontent.com/shidax/docs/master/wakame-livedvd/login.jpg)
+
 起動後のデスクトップは以下のような状態になってます。
+
+![デスクトップ](https://raw.githubusercontent.com/shidax/docs/master/wakame-livedvd/terminal.jpg)
 
 ### ネットワークの設定を実施
 
@@ -54,6 +60,7 @@ NETWORK='192.168.56.0' PREFIX='24' DHCP_RANGE_START='192.168.56.100' DHCP_RANGE_
 
 クライアントPC側から、 http://192.168.56.20:9000 でWebUIにアクセスできました。 demo:demoでログインできます。
 
+![WebUI](https://raw.githubusercontent.com/shidax/docs/master/wakame-livedvd/webui.jpg)
 
 ## 上手く動いてない部分
 
