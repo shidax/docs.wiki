@@ -44,13 +44,15 @@ Git PerspectiveでCloudStackのソースをCloneします。 Clone先はgithub�
 
 こんな感じ
 
+![リポジトリ設定](https://raw.githubusercontent.com/shidax/docs/master/cloudstack-eclipse/git_repository.jpg)
+
 ## Mavenプロジェクトとしてインポート
 
 Maven-EGitのプラグインが入っていいるとGitのコードツリー上からPOMファイルを見つけて、Mavenプロジェクトとしてインポートすることができます。こんな感じです。
 
-右クリック
+![右クリック](https://raw.githubusercontent.com/shidax/docs/master/cloudstack-eclipse/import_as_maven.jpg)
 
-インポートウィザード
+![インポートウィザード](https://raw.githubusercontent.com/shidax/docs/master/cloudstack-eclipse/import_as_maven2.jpg)
 
 あとはとりあえず全選択してインポート実行。自分の環境は1時間位かかった結果、Eclipseが異常終了しました。安定のOOMですね。
 
