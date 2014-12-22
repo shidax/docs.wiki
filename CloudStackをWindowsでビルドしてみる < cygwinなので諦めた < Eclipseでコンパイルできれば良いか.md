@@ -85,7 +85,7 @@ Maven-EGitのプラグインが入っていいるとGitのコードツリー上�
 
 - cloud-apidoc : 非Javaプロジェクト : APIドキュメント
 - cloud-devcloud : 非Javaプロジェクト : 各devcloudを包含するプロジェクト
-- cloud-devcloud-kvm : 非Javaプロジェクト : なんだかPythonコードとか入っている。devcloudってなんだろう
+- cloud-devcloud-kvm : 非Javaプロジェクト : なんだかPythonコードとか入っている。
 - cloud-developer : 非Javaプロジェクト : データ投入のSQLが入っている
 - cloud-engine : 非Javaプロジェクト : 各cloud-engineを包含するプロジェクト
 - cloud-marvin : 非Javaプロジェクト : Pythonコードの山。 marvin ? 
