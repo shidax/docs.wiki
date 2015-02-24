@@ -17,11 +17,11 @@ And I check the following in master branch at 2015/02/24
 In my evaluation environment, the OpenStack provide 34GB disk space. There are 2 hypervisors.
 One hypervisor has 17GB disk space.
 
-(figure)
+![environment](https://github.com/shidax/docs/blob/master/disk_filter/environment.jpg)
 
 If we launch the new instance with 20GB disk. Can it launch or not?
 
-(figure)
+![default_behavior](https://github.com/shidax/docs/blob/master/disk_filter/default_behavior.jpg)
 
 In OpenStack default behavior, it does not block the launch instance for disk space reason.
 Although there are no space, launching the instance goes well.
@@ -33,7 +33,7 @@ Although there are no space, launching the instance goes well.
 If we use DiskFilter, it can block the over commit of disk space.
 Same operation as above, OpenStack says "No valid host"
 
-(figure)
+![disk_filter](https://github.com/shidax/docs/blob/master/disk_filter/disk_filter_behavior.jpg)
 
 In other words , DiskFilter are guaranteed to be available the disk of the size specified in the user.
 
@@ -55,7 +55,8 @@ Actually, 2 compute node share the disk with nfs.
 
 Then, it can launch two instance with 10GB disk.
 
-(figure)
+![problem](https://github.com/shidax/docs/blob/master/disk_filter/can_launch.jpg)
+
 
 OpenStack doesn't know about they share the disk.
 
